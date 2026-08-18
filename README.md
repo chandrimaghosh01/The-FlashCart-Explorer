@@ -1,6 +1,9 @@
 **Book Title:** *The FlashCart Explorer: From Day 0 to Warehouse Hero*
+
 **Company Concept:** We will imagine you joined a quick-commerce company called "FlashCart" (like Zepto/Instamart). 
+
 **Your Role:** Warehouse Team Lead.
+
 **The Game:** You are an explorer. Every day at work is a new "level". You will face problems, learn corporate terms, learn Excel, and become a hero.
 
 **Book Chapters (We will do these one by one):**
